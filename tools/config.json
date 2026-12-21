@@ -1,0 +1,33 @@
+{
+ "n": 3497,
+ "name": "Harvest & Storage Sowing Calendar",
+ "function": "turns a sowing day for harvest crates into germination, harvest and succession dates",
+ "palette": "#f59e0b",
+ "layout": "pilltop",
+ "port": 34970,
+ "defaults": [
+  60.0,
+  7.0,
+  70.0,
+  14.0
+ ],
+ "result": [
+  67.0,
+  130.0,
+  74.0,
+  63.0
+ ],
+ "inputs": [
+  "Sowing day of year (1-365)",
+  "Germination (days)",
+  "Days to harvest",
+  "Succession interval (days)"
+ ],
+ "outputs": [
+  "Germination day",
+  "Harvest day",
+  "Next sowing day",
+  "Season length (days)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 48 H98 L88 100 H32Z M35 48 #f59e0b40 22 80 22 85 48\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"7\"/><path d=\"M28 68 H92 M32 86 H88\" stroke=\"#f59e0b\" stroke-width=\"4\"/></svg>"
+}
